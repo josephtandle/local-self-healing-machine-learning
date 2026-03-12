@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.pid
+memory/
+assets/
+.device_id
